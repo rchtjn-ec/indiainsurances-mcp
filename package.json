@@ -1,0 +1,16 @@
+{
+  "name": "@rchtjn-ec/indiainsurances-mcp",
+  "version": "1.4.0",
+  "description": "Indian insurance policies, clauses, doctors, nurses and agents. Free.",
+  "type": "module",
+  "bin": {
+    "indiainsurances-mcp": "./bin.js"
+  },
+  "files": ["bin.js", "README.md", "server.json", ".mcp.json"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rchtjn-ec/indiainsurances-mcp.git"
+  },
+  "homepage": "https://indiainsurances.com/for-agents"
+}

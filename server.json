@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.indiainsurances/mcp",
+  "title": "IndiaInsurances",
+  "description": "Indian insurance policies, clauses, doctors, nurses and agents. Free.",
+  "version": "1.4.0",
+  "websiteUrl": "https://indiainsurances.com/for-agents",
+  "repository": {
+    "url": "https://github.com/rchtjn-ec/indiainsurances-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://indiainsurances.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://indiainsurances.com/icon-512.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

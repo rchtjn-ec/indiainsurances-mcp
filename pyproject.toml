@@ -1,0 +1,14 @@
+[project]
+name = "indiainsurances-mcp"
+version = "1.4.0"
+description = "Indian insurance policies, clauses, doctors, nurses and agents. Free."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://indiainsurances.com/for-agents"
+MCP = "https://indiainsurances.com/mcp"
+
+[project.scripts]
+indiainsurances-mcp = "indiainsurances_mcp:main"
